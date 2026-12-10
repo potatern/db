@@ -1,0 +1,7 @@
+query,stage,median_ms,speedup
+2,before,277.017,1.0
+2,indexes_only,216.279,1.281
+2,after,188.715,1.468
+3,before,561.746,1.0
+3,indexes_only,559.423,1.004
+3,after,330.044,1.702
